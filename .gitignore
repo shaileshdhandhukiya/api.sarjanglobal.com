@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /.phpunit.cache
 /bootstrap/ssr
 /node_modules
@@ -50,3 +51,36 @@ yarn-error.log
 .env.production
 .phpunit.cache
 /storage/*.key
+=======
+/vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Laravel 4 specific
+bootstrap/compiled.php
+app/storage/
+
+# Laravel 5 & Lumen specific
+public/storage
+public/hot
+
+# Laravel 5 & Lumen specific with changed public path
+public_html/storage
+public_html/hot
+
+storage/*.key
+.env
+Homestead.yaml
+Homestead.json
+/.vagrant
+.phpunit.result.cache
+/.phpunit.cache
+
+/public/build
+/storage/pail
+.env.backup
+.env.production
+.phpactor.json
+auth.json
+>>>>>>> 0e7bda8b81c2143a4ae996e3807a1d20ef5815f3
